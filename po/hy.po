@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-04 17:54+0000\n"
-"PO-Revision-Date: 2026-11-09 21:04+0000\n"
+"PO-Revision-Date: 2026-12-03 16:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/desktop/"
 "pantheon-agent-polkit/hy/>\n"
@@ -21,7 +21,7 @@ msgstr "Պահանջվում է նույնականացում"
 
 #: src/PolkitDialog.vala:103
 msgid "Authenticate"
-msgstr "Նույնականացնել"
+msgstr "Նույնականացում"
 
 #: src/PolkitDialog.vala:104
 msgid "Cancel"
