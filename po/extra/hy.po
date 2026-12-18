@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-04 17:54+0000\n"
-"PO-Revision-Date: 2026-12-02 15:04+0000\n"
+"PO-Revision-Date: 2026-12-19 21:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/desktop/"
 "polkit-agent-extra/hy/>\n"
@@ -60,4 +60,4 @@ msgstr "Թարմացում հարթակի վերջին գրադարանների�
 
 #: data/agent-polkit.metainfo.xml.in:102
 msgid "Fix a potential issue when ending the session"
-msgstr "Շտկվել է աշխատաշրջանն ավարտելիս հնարավոր խնդիրը"
+msgstr "Շտկվել է սեսիան ավարտելիս հնարավոր խնդիրը"
