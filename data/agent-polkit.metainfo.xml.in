@@ -71,7 +71,7 @@
       </description>
     </release>
 
-    <release version="8.0.0" date="2024-05-32" urgency="medium">
+    <release version="8.0.0" date="2024-05-23" urgency="medium">
       <description>
         <ul>
           <li>Update to the latest platform libraries</li>
